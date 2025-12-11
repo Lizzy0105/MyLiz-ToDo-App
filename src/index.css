@@ -1,0 +1,67 @@
+:root {
+  /* MyLiz Theme Colors */
+  --color-primary: #FF0080; /* Hot Pink */
+  --color-secondary: #00E5FF; /* Bright Cyan */
+  --color-accent: #FFD700; /* Gold/Yellow */
+  --color-purple: #9D00FF; /* Electric Purple */
+  --color-bg: #FFF0F5; /* Lavender Blush */
+  --color-card: #FFFFFF;
+  --color-text: #2D0036; /* Dark Purple for text */
+  --color-text-light: #8B5FBF;
+  
+  /* Gradients */
+  --gradient-main: linear-gradient(135deg, #FF0080 0%, #9D00FF 100%);
+  --gradient-bg: linear-gradient(180deg, #FFF0F5 0%, #E0F7FA 100%);
+
+  /* Spacing & Layout */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(157, 0, 255, 0.1);
+  --shadow-md: 0 4px 16px rgba(157, 0, 255, 0.15);
+  --shadow-lg: 0 8px 32px rgba(157, 0, 255, 0.2);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--gradient-bg);
+  color: var(--color-text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+input {
+  font-family: inherit;
+  border: none;
+  outline: none;
+}
+
+/* Scrollbar hiding for clean UI */
+::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
